@@ -1,0 +1,387 @@
+html,body{
+  margin: 0;
+  padding: 0;
+}
+
+
+
+/* Dark gradient background */
+.custom-nav {
+  background: #0d0d17;
+}
+
+/* Glowing brand text */
+.glow-text {
+  color: #caffb9;
+  font-weight: 700;
+  text-shadow: 0 0 8px #9fff9f, 0 0 15px #6fff6f;
+}
+
+/* Nav links default */
+.navbar-nav .nav-link {
+  color: #ffffff;
+  margin-left: 20px;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.navbar-nav .nav-link:hover {
+  color: #6fff6f;
+}
+
+/* Active link (like “Home”) */
+.navbar-nav .nav-link.active {
+  color: #6fff6f;
+  font-weight: 600;
+}
+
+/* Full-page dark gradient */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(to right, #1c1c24, #2e2e38);
+  color: #eaeaea;
+}
+
+/* Text styling */
+.hero-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: white;
+}
+
+.hero-title .highlight {
+  color: rgb(89, 211, 89); /* yellow-green accent */
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #cfcfcf;
+}
+
+/* Social icons */
+.social-icons a {
+  color: #eaeaea;
+  font-size: 1.4rem;
+  transition: color 0.3s ease;
+}
+.social-icons a:hover {
+  color: rgb(49, 168, 49);
+}
+
+/* Square image with slightly rounded corners */
+.profile-wrapper {
+  display: inline-block;
+  padding: 8px;
+  /* border: 3px solid #d6df4e; */
+  /* border-radius: 12px;        */
+}
+
+.profile-img {
+  display: block;
+  width: 220px;
+  height: 220px;             /* keep it square */
+  object-fit: cover;         /* crop/scale without distortion */
+  border-radius: 12px;      /* <-- same slight curve */
+}
+
+/* Section background and spacing */
+.about-section {
+  background: linear-gradient(to right, #1c1c24, #2e2e38);   /* or any color you prefer */
+  color: #eaeaea;
+}
+
+/* Title */
+.about-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #32cd32;              /* green accent */
+}
+
+/* Text */
+.about-text {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Image – square with slight curve, responsive */
+.about-img {
+  width: 100%;
+  max-width: 350px;            /* limit size on large screens */
+  aspect-ratio: 1 / 1;         /* keep it perfectly square */
+  object-fit: cover;           /* prevents stretching */
+  border-radius: 12px;         /* gentle rounded corners */
+}
+
+
+#about{
+  margin-top: 80px;
+}
+
+
+/* body {
+  background: linear-gradient(to right, #0f0f0f, #2c2c2c);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+} */
+
+.skills-title {
+  margin-bottom: 40px;
+  font-weight: bold;
+  color: #32cd32;    
+  padding-left: 30px;
+}
+
+.skill-card {
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.skill-card:hover {
+  transform: scale(1.1);
+}
+
+.skill-card img {
+  width: 90px;
+  margin-bottom: 15px;
+}
+
+.skill-name {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Individual skill colors */
+.skill-name.html {
+  color: white
+}
+
+.skill-name.css {
+  color: white
+}
+
+.skill-name.js {
+  color: white
+}
+
+.skill-name.python {
+  color: white
+}
+
+.skill-name.django {
+  color: white
+}
+
+
+.container{
+  margin-top: 80px;
+}
+
+
+
+
+
+
+body {
+  background-color: #0e0e1a;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Neon green buttons & hover */
+.btn-success {
+  background-color: #32cd32;  
+  border-color: #32cd32;
+  color: #000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-success:hover {
+ background:  #32cd32;  
+  border-color: #32cd32;
+}
+
+/* Outline version */
+.btn-outline-success {
+  border-color:#32cd32;
+  color: #32cd32;  
+}
+.btn-outline-success:hover {
+  background-color: #32cd32;  
+  color: #000;
+}
+
+/* Social icons */
+.social {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  margin: 0 6px;
+  border: 1px solid #32cd32;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  color: #32cd32;
+  transition: 0.3s;
+}
+.social:hover {
+  background:#32cd32;
+  color: #000;
+}
+
+/* Dark input fields */
+.form-control-dark {
+  background-color: #1b1b2b;
+  border: 1px solid #333;
+  color: #fff;
+}
+.form-control-dark::placeholder {
+  color: #aaa;
+}
+.form-control-dark:focus {
+  background-color: #1b1b2b;
+  border-color: #32cd32;
+  box-shadow: 0 0 0 .2rem #32cd32
+}
+
+
+
+#contact{
+  margin-top: 100px;
+  color: #32cd32;
+}
+
+.container{
+  max-width: 95%;
+  margin: 0 auto;
+}
+
+
+.text {
+  color: #ffffff; /* Pure white */
+  font-weight: bold;
+  text-shadow: 
+    0 0 5px #ffffff,
+    0 0 10px #ffffff,
+    0 0 20px #cccccc,
+    0 0 40px #e6e6e6,
+    0 0 80px #ffffff;
+}
+
+/* General Body Styling */
+/* body {
+    background-color: #0f0f0f; /* Dark background */
+    /* color: #e0e0e0; Light text color */
+    /* font-family: 'Poppins', sans-serif;
+    margin: 0;  */
+    /* padding: 0px; */
+/* } */
+
+/* Projects Section Styling */
+ #projects {
+    max-width: 1200px;
+    /* margin: 40px auto; */
+    /* padding: 0 20px; */
+    /* padding-left: 0 20px; */
+    margin-left: auto;
+    margin-right: auto;
+    /* padding-top: 80px;
+    padding-bottom: 80px; */
+
+} 
+
+.section-title {
+  margin-bottom: 40px;
+  font-weight: bold;
+  color: #32cd32;    
+ padding-left: 90px;
+ font-size: 2rem;
+
+}
+
+/* Container for the Project Cards */
+.projects-container {
+  text-align: center;
+    display: grid;
+    /* This creates a responsive grid. Cards will be at least 320px wide. */
+    /* On larger screens, it will fit as many columns as possible. */
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px; /* Space between cards */
+    /* padding-left: 100px; */
+    padding: 30px;
+      /* margin-left: auto;
+    margin-right: auto; */
+}
+
+/* Individual Project Card Styling */
+.project-card {
+    background-color: #1a1a1a; /* Slightly lighter dark background */
+    border-radius: 12px;
+    overflow: hidden; /* Ensures the image corners are rounded */
+    display: flex;
+    flex-direction: column; /* Stacks items vertically */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #2a2a2a;
+    
+}
+
+.project-card:hover {
+    transform: translateY(-5px); /* Slight lift effect on hover */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.project-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.project-card h3 {
+    color: #32cd32; /* Green text for project titles */
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin: 20px 20px 10px 20px;
+}
+
+.project-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0 20px;
+    flex-grow: 1; /* Pushes the button to the bottom */
+}
+
+/* "View in Git" Button Styling */
+.btn-view {
+    display: block;
+    width: fit-content;
+    text-decoration: none;
+    color: #e0e0e0;
+    border: 1px solid #cd2345; /* Red border */
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin: 25px 20px 20px 20px; /* Top, Right, Bottom, Left */
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-view:hover {
+    background-color: #cd2345;
+    color: #ffffff;
+}
+
+/* Media Query for smaller screens */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2rem;
+    }
+
+    .project-card h3 {
+        font-size: 1.3rem;
+    }
+
+    .project-card p {
+        font-size: 0.9rem;
+    }
+}
+
